@@ -1,0 +1,33 @@
+{
+  "appName": "AI English: Speak & Learn",
+  "tagline": "Learn, Play & Chat with AI",
+  "description": "Build English skills with AI chat, interactive games, mistake review, and daily progress tracking. Start learning today!",
+  "features": [],
+  "languages": [
+    "en"
+  ],
+  "companyName": "DatLuyen",
+  "companyAddress": "",
+  "contactEmail": "jobertsonrule56425@gmail.com",
+  "dataCollected": "",
+  "thirdParties": [
+    "Google AdMob",
+    "AppLovin MAX",
+    "Meta Audience Network",
+    "Firebase Crashlytics",
+    "Firebase Performance Monitoring"
+  ],
+  "noThirdParties": false,
+  "childrenDirected": false,
+  "hasSubscription": false,
+  "effectiveDate": "2026-12-22",
+  "accentColor": "",
+  "figmaUrl": "",
+  "extraNotes": "",
+  "storeUrl": null,
+  "packageName": "com.aienglish.learning",
+  "store": "App Store",
+  "platform": "ios",
+  "siteUrl": null,
+  "hosting": null
+}

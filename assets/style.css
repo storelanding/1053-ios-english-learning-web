@@ -1,0 +1,85 @@
+:root{--brand:#5534b3;--brand-2:#ffed78;--bg:#f5f6fa;--text:#211b34;--lav:#f2eeff}
+*{box-sizing:border-box}
+html{scroll-padding-top:115px}
+body{margin:0;color:var(--text);font:17px/1.65 system-ui,-apple-system,sans-serif;overflow-wrap:anywhere}
+.wrap,.legal{width:min(1160px,90%);margin:auto}
+.narrow,.legal{max-width:760px}
+header{position:sticky;top:0;background:#fffffff5;backdrop-filter:blur(14px);z-index:3;border-bottom:1px solid #eee}
+nav,.logo{display:flex;align-items:center;gap:30px;font-size:16px}
+nav{padding:14px 0}
+a,strong,li::marker{color:var(--brand);font-weight:700}
+nav a,.logo,.btn{text-decoration:none;color:inherit}
+.logo{margin-right:auto;gap:10px;font-size:19px;letter-spacing:-.6px}
+.logo img,.cta img{border-radius:24%}
+a:hover{text-decoration:underline}
+section,.legal{padding-block:92px}
+h1,h2,h3{line-height:1.14;letter-spacing:-.04em;margin:0 0 20px;text-wrap:balance}
+h1{font-size:clamp(42px,5vw,64px)}
+h2,.feature h3{font-size:clamp(32px,3.3vw,40px)}
+h3{font-size:22px}
+strong{display:block;margin-bottom:16px;font-size:15px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:center}
+.hero,.cta{background:radial-gradient(ellipse at 86% 82%,#aa65ef,transparent 54%),linear-gradient(125deg,#3e2399,#682ed1 65%,#5234bd);color:white}
+.hero{padding:62px 0;overflow:hidden}
+.hero strong{color:white;background:#ffffff14;border:1px solid #ffffff4d;border-radius:24px;padding:6px 14px;width:fit-content}
+.hero p{font-size:20px;max-width:480px}
+em,.cta a{font-style:normal;color:var(--brand-2)}
+.btn{display:inline-block;background:var(--brand-2);color:var(--text);border-radius:18px;padding:15px 26px;margin-top:12px;box-shadow:0 5px #e9bc4b}
+.stage{position:relative;aspect-ratio:1.04}
+.shot{display:block;width:214px;height:auto;border-radius:30px;box-shadow:0 15px 34px #39237c29}
+.stage .shot{position:absolute;width:43%;top:4%;right:9%;transform:rotate(9deg);border:5px solid var(--text);box-shadow:0 20px 36px #29176866}
+.stage .shot:last-child{left:10%;top:0;transform:rotate(-7deg)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:22px}
+.highlights{padding-top:44px}
+article,aside{padding:26px;border-radius:24px;background:var(--lav)}
+article:nth-child(2){background:#fff6d9}
+article:nth-child(3){background:#e3f8f0}
+article h3{margin:12px 0}
+svg{width:46px;padding:10px;background:white;border-radius:14px;fill:none;stroke:var(--brand);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+ul{padding-left:22px}
+li{margin:7px 0}
+#features{padding:0}
+#features h2{text-align:center;margin-bottom:38px}
+.feature{padding:58px 0}
+.feature:nth-child(even),.tint,footer{background:var(--bg)}
+.feature .pair{max-width:980px}
+.feature img{justify-self:center}
+.feature:nth-child(even) img{order:-1}
+.gallery{display:flex;gap:24px;overflow:auto;scroll-snap-type:x mandatory;padding:20px 0}
+figure{scroll-snap-align:start;margin:0;text-align:center;font-size:15px;font-weight:700}
+figcaption{margin-top:24px}
+details{border-bottom:1px solid #ddd;padding:20px 0}
+summary{cursor:pointer;font-weight:700}
+.cta{text-align:center;padding-inline:5%}
+.cta img{margin-bottom:18px}
+footer{padding:48px 0;font-size:15px}
+.legal h1{font-size:42px}
+.legal h2{font-size:24px;margin-top:44px}
+.legal h3{font-size:19px;margin-top:24px}
+.legal section{padding:0}
+aside{border-left:5px solid var(--brand)}
+aside h2{margin-top:0!important}
+.toc{columns:2}
+.toc a{display:block;break-inside:avoid;margin-bottom:8px}
+.scroll{overflow:auto;margin:18px 0}
+table{border-collapse:collapse;min-width:620px}
+td,th{border:1px solid #dedbe8;padding:12px;text-align:left;vertical-align:top}
+th{background:var(--lav)}
+@media(max-width:800px){
+nav{flex-wrap:wrap;justify-content:space-between;gap:8px;font-size:14px;padding:9px 0}
+nav .logo{width:100%;justify-content:center;font-size:17px}
+section,.legal{padding-block:60px}
+.pair,.grid{grid-template-columns:1fr;gap:34px}
+.hero{text-align:center;padding:46px 0}
+.hero strong{margin:0 auto 20px;font-size:13px}
+.hero p{font-size:17px;margin:16px auto}
+.stage{width:min(100%,440px);margin:6px auto}
+.stage .shot{border-radius:24px;border-width:4px}
+.feature:nth-child(even) img{order:0}
+.toc{columns:1}
+}
+@media(prefers-reduced-motion:no-preference){
+html{scroll-behavior:smooth}
+article,.btn{transition:transform .2s}
+article:hover,.btn:hover{transform:translateY(-4px)}
+}
